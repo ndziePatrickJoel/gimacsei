@@ -36,5 +36,4 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 
 
 ### License
-
-mit
+This software is source-available. Deployment or operational use requires written authorization from GIMAC.

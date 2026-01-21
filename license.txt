@@ -1,21 +1,174 @@
-MIT License
+GIMAC SOURCE AVAILABLE LICENSE
+Version 1.0 (GSAL-1.0)
 
-Copyright (c) [year] [fullname]
+Copyright (c) © GIMAC
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Definitions
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+For the purposes of this License:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+“GIMAC” means Groupement Interbancaire Monétique de l’Afrique Centrale, including its successors and authorized representatives.
+
+“Software” means the source code, documentation, configuration files, schemas, templates, and any other materials contained in this repository.
+
+“Authorized User” means an entity that has received explicit prior written authorization from GIMAC to use the Software.
+
+“Use” means to install, execute, deploy, modify, test, operate, distribute, or make available the Software or any derivative thereof.
+
+“Production Environment” means any environment used for live operations, testing, certification, pilot, pre-production, or commercial purposes.
+
+“Certification” means the formal technical and operational validation process defined and administered by GIMAC.
+
+2. License Grant (Source Availability)
+
+Subject to the terms of this License, GIMAC grants you a non-exclusive, non-transferable, revocable license to:
+
+View and inspect the source code of the Software;
+
+Copy the Software solely for internal evaluation, audit, educational, or review purposes;
+
+Analyze the Software for interoperability or compliance preparation.
+
+No other rights are granted under this License.
+
+3. Restrictions on Use
+3.1 Prohibited Uses Without Authorization
+
+Unless you are an Authorized User, you MUST NOT, directly or indirectly:
+
+Deploy or execute the Software in any Production Environment;
+
+Use the Software to process real or simulated financial transactions;
+
+Connect the Software to any GIMAC infrastructure or participant system;
+
+Modify, adapt, extend, or create derivative works of the Software;
+
+Distribute, sublicense, sell, lease, host, or offer the Software as a service;
+
+Use the Software for commercial, institutional, or operational purposes.
+
+Any such use requires prior written authorization from GIMAC.
+
+3.2 Certification Requirement
+
+Even with authorization, Use of the Software is permitted only after successful Certification by GIMAC and strictly in accordance with:
+
+The approved scope of use;
+
+GIMAC technical specifications;
+
+Operational, security, and compliance rules.
+
+Failure to maintain certification automatically revokes authorization.
+
+4. Authorized Users
+
+GIMAC may grant authorization to:
+
+Financial institutions;
+
+Payment service providers;
+
+Fintechs;
+
+Technology partners;
+
+Government or regulatory entities;
+
+Authorization is discretionary, revocable, and non-transferable.
+
+5. Modifications and Contributions
+5.1 Modifications
+
+Unauthorized Users may not modify the Software.
+
+Authorized Users may modify the Software only within the scope explicitly approved by GIMAC.
+
+5.2 Contributions
+
+Any contribution (code, documentation, schemas, or otherwise) submitted to GIMAC:
+
+Is deemed voluntary;
+
+Grants GIMAC a perpetual, irrevocable, worldwide, royalty-free right to use, modify, and redistribute the contribution;
+
+Does not grant the contributor any ownership or special rights.
+
+6. Intellectual Property
+
+The Software is licensed, not sold.
+
+All intellectual property rights remain the exclusive property of GIMAC.
+
+This License does not grant any rights to GIMAC trademarks, logos, or names.
+
+Any use of GIMAC branding requires separate written authorization.
+
+7. Compliance and Audit Rights
+
+GIMAC reserves the right to:
+
+Audit any Authorized User’s use of the Software;
+
+Require logs, evidence, or access necessary to verify compliance;
+
+Suspend or revoke authorization in case of non-compliance.
+
+8. Termination
+
+This License is automatically terminated if you:
+
+Violate any term of this License;
+
+Use the Software without authorization;
+
+Fail certification or compliance requirements.
+
+Upon termination, you must immediately:
+
+Cease all use of the Software;
+
+Destroy all copies in your possession;
+
+Certify destruction upon request.
+
+9. No Warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
+
+MERCHANTABILITY;
+
+FITNESS FOR A PARTICULAR PURPOSE;
+
+NON-INFRINGEMENT;
+
+SECURITY OR ERROR-FREE OPERATION.
+
+10. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, GIMAC SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THIS LICENSE.
+
+11. Governing Law and Jurisdiction
+
+This License shall be governed by and construed in accordance with the laws applicable to GIMAC’s legal domicile, without regard to conflict-of-law principles.
+
+Any dispute arising under this License shall be subject to the exclusive jurisdiction of the competent courts designated by GIMAC.
+
+12. Severability
+
+If any provision of this License is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+13. Entire Agreement
+
+This License constitutes the entire agreement between you and GIMAC concerning the Software and supersedes any prior agreements or understandings relating to it.
+
+14. Contact
+
+For authorization, certification, or licensing inquiries, contact:
+
+GIMAC
+Official channels designated by GIMAC
+
+END OF LICENSE
